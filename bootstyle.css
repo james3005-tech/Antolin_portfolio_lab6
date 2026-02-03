@@ -1,0 +1,140 @@
+/* Navbar shadow */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #1f1f2e, #2b2b45);
+    color: white;
+}
+
+.hero h1 {
+    font-weight: 700;
+}
+
+.hero .btn {
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+
+/* SECTION SPACING */
+.section-padding {
+    padding: 80px 0;
+}
+
+
+
+/* SERVICES CARDS */
+#services .card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+#services .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+
+
+/* PROJECT CARDS */
+#projects .card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+#projects .card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+#projects img {
+    height: 200px;
+    object-fit: cover;
+}
+
+
+
+/* CONTACT FORM */
+#contact form {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+
+/* FOOTER */
+footer {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+
+.hero {
+    background: linear-gradient(135deg, #1f1f2e, #2b2b45);
+    color: #ffffff;
+}
+.hero .btn {
+    background-color: #4e73df;
+    border: none;
+}
+.hero .btn:hover {
+    background-color: #2e59d9;
+}
+
+
+#services {
+    background-color: #f4f8fc;
+}
+
+#services .card {
+    background-color: #ffffff;
+}
+
+#services h4 {
+    color: #4e73df;
+}
+
+
+#projects {
+    background-color: #f4f8fc;
+}
+
+#projects .card-title {
+    color: #2b2b45;
+}
+
+#projects .btn {
+    background-color: #1f1f2e;
+    color: white;
+    border: none;
+}
+
+#projects .btn:hover {
+    background-color: #4e73df;
+}
+
+
+
+#contact {
+    background-color: #f4f8fc;
+}
+
+#contact button {
+    background-color: #4e73df;
+    border: none;
+}
+
+#contact button:hover {
+    background-color: #2e59d9;
+}

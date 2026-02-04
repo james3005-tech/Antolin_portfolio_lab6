@@ -3,13 +3,14 @@
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
 
-/* HERO SECTION */
+/* Profile */
 .hero {
     min-height: 100vh;
     display: flex;
     align-items: center;
     background: linear-gradient(135deg, #1f1f2e, #2b2b45);
     color: white;
+    
 }
 
 .hero h1 {
@@ -19,6 +20,12 @@
 .hero .btn {
     border-radius: 30px;
     padding: 10px 25px;
+    background-color: #4e73df;
+    border: none;
+}
+
+.hero .btn:hover {
+    background-color: #2e59d9;
 }
 
 /* SECTION SPACING */
@@ -28,47 +35,86 @@
 
 
 
-/* SERVICES CARDS */
+/* SERVICES  */
 #services .card {
     border: none;
     border-radius: 15px;
     transition: all 0.3s ease;
     box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-}
+    background-color: #ffffff;
+    }
 
 #services .card:hover {
     transform: translateY(-10px);
     box-shadow: 0 15px 30px rgba(0,0,0,0.15);
 }
 
+#services {
+    background-color: #f4f8fc;
+}
+
+#services h4 {
+    color: #526fc3;
+}
 
 
-/* PROJECT CARDS */
-#projects .card {
+
+/* PROJECT  */
+.projects .card {
     border: none;
     border-radius: 15px;
     overflow: hidden;
     transition: all 0.3s ease;
 }
 
-#projects .card:hover {
+.projects .card-title {
+    color: #2b2b45;
+}
+
+.projects .card:hover {
     transform: scale(1.03);
     box-shadow: 0 15px 35px rgba(0,0,0,0.15);
 }
 
-#projects img {
+.projects img {
     height: 200px;
     object-fit: cover;
 }
 
+.projects {
+    background-color: #f4f8fc;
+}
+
+.projects .btn {
+    background-color: #1f1f2e;
+    color: white;
+    border: none;
+}
+
+.projects .btn:hover {
+    background-color: #4e73df;
+}
 
 
-/* CONTACT FORM */
-#contact form {
+
+/* CONTACT  */
+.contact form {
     background: white;
     padding: 25px;
     border-radius: 15px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+#contact {
+    background-color: #f4f8fc;
+}
+
+.contact button {
+    background-color: #4e73df;
+    border: none;
+}
+
+.contact button:hover {
+    background-color: #2e59d9;
 }
 
 
@@ -77,64 +123,73 @@
 footer {
     font-size: 14px;
     letter-spacing: 0.5px;
-}
-
-
-.hero {
+    text-align: center;
     background: linear-gradient(135deg, #1f1f2e, #2b2b45);
-    color: #ffffff;
-}
-.hero .btn {
-    background-color: #4e73df;
-    border: none;
-}
-.hero .btn:hover {
-    background-color: #2e59d9;
+    color: white;
 }
 
 
-#services {
-    background-color: #f4f8fc;
-}
-
-#services .card {
+/* certifications */
+#certifications {
     background-color: #ffffff;
 }
 
-#services h4 {
-    color: #4e73df;
+#certifications .card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+#certifications .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Icon circle background */
+#certifications i {
+    background-color: #e9f0ff;
+    padding: 20px;
+    border-radius: 50%;
 }
 
 
-#projects {
+/* education */
+#education {
     background-color: #f4f8fc;
 }
 
-#projects .card-title {
+#education .card {
+    border: none;
+    border-left: 5px solid #4e73df;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+#education h4 {
     color: #2b2b45;
+    font-weight: 700;
 }
 
-#projects .btn {
-    background-color: #1f1f2e;
-    color: white;
-    border: none;
-}
-
-#projects .btn:hover {
-    background-color: #4e73df;
+#education .text-muted {
+    font-size: 14px;
 }
 
 
 
-#contact {
-    background-color: #f4f8fc;
+section h2 {
+    font-weight: 700;
+    color: #2b2b45;
+    position: relative;
 }
 
-#contact button {
-    background-color: #4e73df;
-    border: none;
-}
-
-#contact button:hover {
-    background-color: #2e59d9;
+/* Decorative underline under titles */
+section h2::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background: #4e73df;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
 }
